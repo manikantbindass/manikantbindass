@@ -1,6 +1,8 @@
+<a id="top"></a>
+
 <!-- Repository-hosted SVG animations; no scripts or embedded iframes. -->
 <p align="center">
-  <img src="assets/profile-hero.svg" width="100%" alt="Manikant Kumar — AI-augmented full stack developer, backend engineer and smart contract developer. Animated orbital constellation." />
+  <img src="assets/aurora/eclipse.svg" width="100%" alt="Manikant Kumar — AI-augmented full stack developer, backend engineer and smart contract developer. An eclipse rises over a mountain lake." />
 </p>
 
 <p align="center">
@@ -40,7 +42,7 @@
 
 <a id="about"></a>
 
-## Complex ideas. Useful software.
+<h2><img src="assets/aurora/about.svg" width="100%" alt="Complex ideas. Useful software." /></h2>
 
 I'm **Manikant Kumar**, a developer working across **AI-augmented full stack development, backend engineering, and blockchain smart contracts**. I turn complex problems into clear architectures, connected workflows, and useful software.
 
@@ -79,7 +81,7 @@ My current focus is **agentic AI, retrieval-augmented generation, secure APIs, a
 
 <a id="featured-work"></a>
 
-## Featured work
+<h2><img src="assets/aurora/featured-work.svg" width="100%" alt="Featured work" /></h2>
 
 <p align="center">
   <img src="assets/project-workflows-jewel.svg" width="100%" alt="Animated project workflows. AutoHealOps: observe telemetry, flag an anomaly, and review recovery. FlowNova AI: build, publish, and run a workflow. SecureRxChain: register a batch, scan its QR code, and verify it." />
@@ -149,7 +151,7 @@ My current focus is **agentic AI, retrieval-augmented generation, secure APIs, a
 
 <a id="engineering"></a>
 
-## Engineering, with the whole system in mind
+<h2><img src="assets/aurora/engineering.svg" width="100%" alt="Engineering, with the whole system in mind" /></h2>
 
 | Layer | What I focus on |
 | :--- | :--- |
@@ -159,6 +161,12 @@ My current focus is **agentic AI, retrieval-augmented generation, secure APIs, a
 | **Data** | PostgreSQL, MongoDB, SQL, Redis, vector search, Pandas, and NumPy. |
 | **Delivery** | Containers, Kubernetes, CI/CD, Linux, AWS, Azure, and learning GCP. |
 | **Trust** | API security, DevSecOps, prompt injection defense, data leakage prevention, and smart contract security. |
+
+<p align="center">
+  <img src="assets/aurora/retrieval.svg" width="100%" alt="Example RAG workflow. Check the user’s permissions, retrieve relevant text, generate an answer using that context, then verify its citations." />
+</p>
+
+**A practical test for retrieval.** Give two users the same question but different document permissions. Check that each answer cites only passages that user can read. Remove the supporting passage and see whether the system acknowledges the gap.
 
 **How I approach a build:** understand the problem → define service and data boundaries → build a useful slice → test the behavior → deploy and observe → improve.
 
@@ -175,7 +183,7 @@ My current focus is **agentic AI, retrieval-augmented generation, secure APIs, a
 
 <a id="toolkit"></a>
 
-## My toolkit
+<h2><img src="assets/aurora/toolkit.svg" width="100%" alt="My toolkit" /></h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,py,js,ts,cpp,solidity&amp;perline=6" alt="Java, Python, JavaScript, TypeScript, C++ and Solidity" />
@@ -202,15 +210,41 @@ C, Go, HTML, CSS, Express, Three.js, NumPy, Pandas, pylab, Nginx, Bash, Jenkins,
 
 <a id="ai-radar"></a>
 
-## AI radar · from models to agents
+<h2><img src="assets/aurora/ai-radar.svg" width="100%" alt="AI radar · from models to agents" /></h2>
 
 A curated timeline of the releases shaping how I think about AI engineering.
+
+[December releases](#december-releases) · [Model comparison guide](#model-comparison) · [Timeline sources](#timeline-sources)
 
 <p align="center">
   <img src="assets/ai-radar-jewel.svg" width="100%" alt="Animated AI timeline with six flip cards, from GPT-3 in 2020 to tool-using agents in 2026. October and November highlights include GPT-6.2 Astra and Sol, Claude Fable 5.2 and Mythos 5.2, and Gemini 4 Neon and Carbon." />
 </p>
 
+<a id="december-releases"></a>
+
 ### Models I’m tracking
+
+**December 2026 · Checked December 28, 2026.** These are selected announcements and availability updates. The dates come from the providers. The engineering questions below are ideas for testing each release.
+
+<p align="center">
+  <img src="assets/aurora/december-2026.svg" width="100%" alt="December 2026 model releases grouped by coding, audio, routing, and multimodal tasks. The table below links to the providers." />
+</p>
+
+| Release and access | What I’d test |
+| :--- | :--- |
+| **[Claude Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)**<br>Dec 21 · Claude, including Sonnet on Free | Can Opus reproduce a layout from a screenshot? Can Sonnet handle repeated edits without changing unrelated code? |
+| **[Voxtral 3.1](https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/)**<br>Dec 21 · Mistral API and AI Studio, public preview | Track speaker changes in a recorded discussion and check the pronunciation of technical terms in synthesized speech. |
+| **[Gemini Helium](https://aistudio.google.com/docs/changelog#12-18-2026)**<br>Dec 18 · Free and paid Gemini API tiers | Compare how different reasoning settings affect latency and tool selection when several agents work in parallel. |
+| **[Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)**<br>Dec 17 · Downloadable weights and hosted API | Run the same code review on a hosted endpoint and a self-hosted model. Compare memory use, latency, and missed bugs. |
+| **[Gemini Live 1](https://aistudio.google.com/docs/changelog#12-16-2026)**<br>Dec 16 · Free and paid Gemini API tiers | Interrupt a voice assistant mid-task and check whether it resumes without repeating a tool call. |
+| **[DeepSeek V4.1 Flash 1214](https://api-docs.deepseek.com/updates/)**<br>Dec 14 · Web, app, and API via `deepseek-flash` | Replay a fixed set of repository issues after the model update and compare test results with saved runs. |
+| **[GPT-6.3 Astra](https://help.openai.com/en/articles/9624314-model-release-notes)**<br>Dec 11 · OpenAI API | Give it a failing integration test and trace whether the proposed fix addresses the root cause. |
+| **[Gemini Nano Banana 3](https://aistudio.google.com/docs/changelog#12-08-2026)**<br>Dec 8 · Paid Gemini API | Separate an illustration into transparent layers and check whether the edges line up when recomposed. |
+
+**Two API changes worth testing** · [Google’s December 22 update](https://aistudio.google.com/docs/changelog#12-22-2026) lets managed agents reuse a working environment across interactions. [DeepSeek’s December 25 update](https://api-docs.deepseek.com/updates/) adds image search to its Search API.
+
+<details>
+<summary><strong>November 2026 model watchlist</strong> · Earlier releases and access notes</summary>
 
 **Last checked November 27, 2026.** Dates are in 2026 and mark the listed release or availability milestone. The table links to the providers’ announcements and model docs.
 
@@ -228,7 +262,11 @@ A curated timeline of the releases shaping how I think about AI engineering.
 
 For the rest of the Claude lineup, [Opus 5.5](https://www.anthropic.com/claude-opus-5-5) is the general-purpose option for complex work, [Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5) balances capability and cost, and [Haiku 5.5](https://www.anthropic.com/claude-haiku-5-5) targets fast, high-volume tasks.
 
+</details>
+
 > **My builder takeaway:** evaluate models on the actual workflow—quality, latency, cost, tool reliability, and security—then design routing and fallbacks around the result.
+
+<a id="model-comparison"></a>
 
 <details>
 <summary><strong>How I compare models for engineering work</strong></summary>
@@ -259,6 +297,8 @@ For the rest of the Claude lineup, [Opus 5.5](https://www.anthropic.com/claude-o
 
 </details>
 
+<a id="timeline-sources"></a>
+
 <details>
 <summary><strong>Timeline notes & official sources</strong></summary>
 
@@ -275,7 +315,7 @@ The timeline shows selected milestones. The 2026 “agents + tool use” card ma
 
 <a id="explore"></a>
 
-## Follow the project trails
+<h2><img src="assets/aurora/explore.svg" width="100%" alt="Follow the project trails" /></h2>
 
 Choose a topic to browse matching repositories on my GitHub.
 
@@ -317,6 +357,10 @@ I share ideas and learning on [Medium](https://medium.com/@manikantbindass) and 
 <summary><strong>Behind the code</strong></summary>
 
 <p align="center">
+  <img src="assets/profile-hero.svg" width="100%" alt="Manikant Kumar — AI-augmented full stack developer, backend engineer and smart contract developer. Animated orbital constellation." />
+</p>
+
+<p align="center">
   <img src="manikant-animated.gif" width="360" alt="Animated portrait of Manikant" />
 </p>
 
@@ -326,7 +370,7 @@ When I'm away from code, you'll often find me reading novels. Curiosity connects
 
 <a id="connect"></a>
 
-## Let's connect
+<h2><img src="assets/aurora/connect.svg" width="100%" alt="Let's connect" /></h2>
 
 Have an idea involving **AI applications, backend systems, smart contracts, or system design**? Let's talk.
 
@@ -347,7 +391,7 @@ Have an idea involving **AI applications, backend systems, smart contracts, or s
 
 <a id="research"></a>
 
-## Research spotlight · Attention Is All You Need
+<h2><img src="assets/aurora/research.svg" width="100%" alt="Research spotlight · Attention Is All You Need" /></h2>
 
 **Ashish Vaswani et al. · NeurIPS 2017** · [Read the paper](https://arxiv.org/abs/1706.03762) · [PDF](https://arxiv.org/pdf/1706.03762)
 
@@ -371,3 +415,5 @@ In this example, **moved** supplies the query. Each query–key dot product is s
 <p align="center">
   <a href="mailto:manikantbindas@gmail.com"><img src="assets/profile-footer.svg" width="100%" alt="Build with intent. Keep exploring. Learn how systems work. Build something that matters. Click to email Manikant." /></a>
 </p>
+
+<p align="center"><a href="#top"><strong>↑ Back to the top</strong></a> &nbsp; · &nbsp; <a href="#featured-work">Featured work</a> &nbsp; · &nbsp; <a href="#ai-radar">AI Radar</a> &nbsp; · &nbsp; <a href="#connect">Connect</a></p>

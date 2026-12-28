@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="166" viewBox="0 0 1200 166" role="img" aria-labelledby="title desc">
+<title id="title">AI radar from models to agents</title>
+<desc id="desc">Section 5 of 8. model watch.</desc>
+<defs>
+<clipPath id="frame"><rect width="1200" height="166" rx="24"/></clipPath>
+<linearGradient id="night" x1=".15" x2="1" y2=".45"><stop offset="0" stop-color="#080f20" stop-opacity="1"/><stop offset="0.5" stop-color="#0d2431" stop-opacity="1"/><stop offset="1" stop-color="#18584d" stop-opacity="1"/></linearGradient>
+<linearGradient id="light" ><stop offset="0" stop-color="#ffdfa1" stop-opacity="1"/><stop offset="0.5" stop-color="#9ae6d2" stop-opacity="1"/><stop offset="1" stop-color="#fffea4" stop-opacity="1"/></linearGradient>
+<radialGradient id="highlight" ><stop offset="0" stop-color="#9ae6d2" stop-opacity=".27"/><stop offset="1" stop-color="#9ae6d2" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+text{font-family:Georgia,'Times New Roman',serif}
+.label{font-family:'Segoe UI',Arial,sans-serif;font-weight:600}
+.mono{font-family:Consolas,'Liberation Mono',monospace}
+.glint{animation:glint 4.8s ease-in-out infinite alternate}
+.glint:nth-of-type(even){animation-delay:-3s}
+@keyframes glint{from{opacity:.36}to{opacity:1}}
+
+.spin{animation:spin 42s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wave{animation:wave 9s ease-in-out infinite alternate}
+@keyframes wave{to{transform:translate(16px,-6px)}}
+.trace{stroke-dasharray:3 97;animation:trace 8s linear infinite}
+@keyframes trace{to{stroke-dashoffset:-100}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="166" fill="url(#night)"/>
+<circle cx="988" cy="93" r="191" fill="url(#highlight)" />
+<text x="49" y="46" font-size="18" fill="#9ae6d2" class="mono" letter-spacing="3">05   /   MODEL WATCH</text>
+<circle cx="975" cy="150" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="816" cy="32" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="768" cy="135" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="897" cy="42" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="814" cy="117" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="699" cy="91" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="850" cy="94" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="1160" cy="86" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="762" cy="109" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="864" cy="69" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="1010" cy="78" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="1066" cy="8" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="908" cy="111" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="914" cy="40" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="1146" cy="104" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="1145" cy="109" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="914" cy="12" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="1123" cy="20" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="1076" cy="118" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="1019" cy="21" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="808" cy="35" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="793" cy="36" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="1091" cy="130" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="1137" cy="105" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="854" cy="10" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="1041" cy="18" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="827" cy="73" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="788" cy="33" r="1.5" fill="#fff1ce" opacity=".52"/>
+<text x="46" y="119" font-size="59" fill="#fff4de" textLength="669" lengthAdjust="spacingAndGlyphs" letter-spacing="-1">AI radar<tspan dx="20" fill="#9ae6d2" font-style="italic" font-size="42">from models to agents</tspan></text>
+<g transform="translate(1136 37) scale(0.78)" class="glint">
+<path d="M0 -12Q.5 -1 8 0Q.5 1 0 12Q-.5 1 -8 0Q-.5 -1 0 -12" fill="#ffdda5" stroke="none" stroke-width="1" />
+</g>
+<g transform="translate(837 124) scale(0.56)" class="glint">
+<path d="M0 -12Q.5 -1 8 0Q.5 1 0 12Q-.5 1 -8 0Q-.5 -1 0 -12" fill="#9ae6d2" stroke="none" stroke-width="1" />
+</g>
+<circle cx="990" cy="83" r="28" fill="none" stroke="#a3e7d3" opacity=".47"/>
+<circle cx="990" cy="83" r="51" fill="none" stroke="#a3e7d3" opacity=".47"/>
+<circle cx="990" cy="83" r="74" fill="none" stroke="#a3e7d3" opacity=".47"/>
+<circle cx="990" cy="83" r="99" fill="none" stroke="#a3e7d3" opacity=".47"/>
+<g transform="translate(990 83)" >
+<g class="spin" style="animation-duration:10s"><path d="M0 0L79 -59A99 99 0 0 1 99 0Z" fill="#7bfdd7" stroke="none" stroke-width="1" opacity=".2"/><path d="M0 0H99" fill="none" stroke="#bdffe1" stroke-width="2" /></g>
+</g>
+<circle cx="978" cy="46" r="5" fill="#ffdfa3" class="glint"/>
+<circle cx="1034" cy="109" r="5" fill="#ffdfa3" class="glint"/>
+<circle cx="945" cy="122" r="5" fill="#ffdfa3" class="glint"/>
+<circle cx="990" cy="83" r="5" fill="#ffdfa3" class="glint"/>
+<circle cx="1063" cy="65" r="5" fill="#ffdfa3" class="glint"/>
+</g>
+</svg>

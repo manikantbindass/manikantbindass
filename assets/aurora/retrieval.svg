@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="342" viewBox="0 0 1200 342" role="img" aria-labelledby="title desc">
+<title id="title">A request through a retrieval-augmented generation system</title>
+<desc id="desc">User question, permission check, retrieval, generation with context, and citation review.</desc>
+<defs>
+<clipPath id="frame"><rect width="1200" height="342" rx="24"/></clipPath>
+<linearGradient id="background" x2="1" y2=".7"><stop offset="0" stop-color="#0b1023" stop-opacity="1"/><stop offset="0.5" stop-color="#1c162b" stop-opacity="1"/><stop offset="1" stop-color="#101e28" stop-opacity="1"/></linearGradient><linearGradient id="spectrum" ><stop offset="0" stop-color="#f4b27f" stop-opacity="1"/><stop offset="0.25" stop-color="#ef96c2" stop-opacity="1"/><stop offset="0.5" stop-color="#cca0ff" stop-opacity="1"/><stop offset="0.75" stop-color="#89c6ff" stop-opacity="1"/><stop offset="1" stop-color="#83e7cf" stop-opacity="1"/></linearGradient>
+</defs>
+<style>
+text{font-family:Georgia,'Times New Roman',serif}
+.label{font-family:'Segoe UI',Arial,sans-serif;font-weight:600}
+.mono{font-family:Consolas,'Liberation Mono',monospace}
+.glint{animation:glint 4.8s ease-in-out infinite alternate}
+.glint:nth-of-type(even){animation-delay:-3s}
+@keyframes glint{from{opacity:.36}to{opacity:1}}
+
+.beacon{animation:beacon 9s ease-in-out infinite}
+@keyframes beacon{0%,21%,100%{opacity:.15}8%{opacity:.9}}
+.signal{stroke-dasharray:3 97;animation:signal 9s linear infinite}
+@keyframes signal{to{stroke-dashoffset:-100}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="342" fill="url(#background)"/>
+<text x="46" y="50" font-size="20" fill="#ffdaab" class="mono" letter-spacing="2">ENGINEERING   /   A REQUEST THROUGH A RAG SYSTEM</text>
+<text x="46" y="111" font-size="46" fill="#fff2df" >Where does the answer come from?</text>
+<path d="M47 142H1149" fill="none" stroke="#48415a" stroke-width="1" />
+<path d="M35 207L1165 207.1" fill="none" stroke="url(#spectrum)" stroke-width="2" opacity=".62"/>
+<path d="M35 207L1165 207.1" fill="none" stroke="#fff2ca" stroke-width="5" class="signal" pathLength="100" stroke-linecap="round"/>
+<g transform="translate(137 207)" >
+<circle cx="0" cy="0" r="41" fill="none" stroke="#f9bf93" stroke-width="3" class="beacon" style="animation-delay:-9.00s"/><circle cx="0" cy="0" r="32" fill="#14182a" stroke="#f9bf93" stroke-width="2"/><path d="M-15 -12h30v20h-16l-7 7v-7h-7Z" fill="none" stroke="#f9bf93" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="137" y="283" font-size="29" fill="#f9bf93" text-anchor="middle" class="label">Question</text>
+<text x="137" y="314" font-size="20" fill="#e3dfee" text-anchor="middle" class="label">User input</text>
+<g transform="translate(368 207)" >
+<circle cx="0" cy="0" r="41" fill="none" stroke="#fda6cb" stroke-width="3" class="beacon" style="animation-delay:-7.16s"/><circle cx="0" cy="0" r="32" fill="#14182a" stroke="#fda6cb" stroke-width="2"/><path d="M-11 -4h22v18h-22ZM-7 -4v-5a7 7 0 0 1 14 0v5M0 3v5" fill="none" stroke="#fda6cb" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="368" y="283" font-size="29" fill="#fda6cb" text-anchor="middle" class="label">Access</text>
+<text x="368" y="314" font-size="20" fill="#e3dfee" text-anchor="middle" class="label">Check permissions</text>
+<g transform="translate(599 207)" >
+<circle cx="0" cy="0" r="41" fill="none" stroke="#dfb3ff" stroke-width="3" class="beacon" style="animation-delay:-5.32s"/><circle cx="0" cy="0" r="32" fill="#14182a" stroke="#dfb3ff" stroke-width="2"/><path d="M8 -3A11 11 0 1 1 -14 -3A11 11 0 0 1 8 -3M5 5L15 15" fill="none" stroke="#dfb3ff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="599" y="283" font-size="29" fill="#dfb3ff" text-anchor="middle" class="label">Retrieval</text>
+<text x="599" y="314" font-size="20" fill="#e3dfee" text-anchor="middle" class="label">Find relevant text</text>
+<g transform="translate(830 207)" >
+<circle cx="0" cy="0" r="41" fill="none" stroke="#b1cbff" stroke-width="3" class="beacon" style="animation-delay:-3.48s"/><circle cx="0" cy="0" r="32" fill="#14182a" stroke="#b1cbff" stroke-width="2"/><path d="M0 -17Q2 -2 15 0Q2 2 0 17Q-2 2 -15 0Q-2 -2 0 -17Z" fill="none" stroke="#b1cbff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="830" y="283" font-size="29" fill="#b1cbff" text-anchor="middle" class="label">Generation</text>
+<text x="830" y="314" font-size="20" fill="#e3dfee" text-anchor="middle" class="label">Draft with context</text>
+<g transform="translate(1061 207)" >
+<circle cx="0" cy="0" r="41" fill="none" stroke="#85f0d7" stroke-width="3" class="beacon" style="animation-delay:-1.64s"/><circle cx="0" cy="0" r="32" fill="#14182a" stroke="#85f0d7" stroke-width="2"/><path d="M-14 1l9 9 19 -20" fill="none" stroke="#85f0d7" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="1061" y="283" font-size="29" fill="#85f0d7" text-anchor="middle" class="label">Review</text>
+<text x="1061" y="314" font-size="20" fill="#e3dfee" text-anchor="middle" class="label">Verify citations</text>
+</g>
+</svg>

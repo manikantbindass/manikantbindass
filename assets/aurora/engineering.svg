@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="166" viewBox="0 0 1200 166" role="img" aria-labelledby="title desc">
+<title id="title">Engineering, with the whole system in mind</title>
+<desc id="desc">Section 3 of 8. architecture.</desc>
+<defs>
+<clipPath id="frame"><rect width="1200" height="166" rx="24"/></clipPath>
+<linearGradient id="night" x1=".15" x2="1" y2=".45"><stop offset="0" stop-color="#080f20" stop-opacity="1"/><stop offset="0.5" stop-color="#12183e" stop-opacity="1"/><stop offset="1" stop-color="#37357b" stop-opacity="1"/></linearGradient>
+<linearGradient id="light" ><stop offset="0" stop-color="#ffdfa1" stop-opacity="1"/><stop offset="0.5" stop-color="#a5bdff" stop-opacity="1"/><stop offset="1" stop-color="#fffea4" stop-opacity="1"/></linearGradient>
+<radialGradient id="highlight" ><stop offset="0" stop-color="#a5bdff" stop-opacity=".27"/><stop offset="1" stop-color="#a5bdff" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+text{font-family:Georgia,'Times New Roman',serif}
+.label{font-family:'Segoe UI',Arial,sans-serif;font-weight:600}
+.mono{font-family:Consolas,'Liberation Mono',monospace}
+.glint{animation:glint 4.8s ease-in-out infinite alternate}
+.glint:nth-of-type(even){animation-delay:-3s}
+@keyframes glint{from{opacity:.36}to{opacity:1}}
+
+.spin{animation:spin 42s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wave{animation:wave 9s ease-in-out infinite alternate}
+@keyframes wave{to{transform:translate(16px,-6px)}}
+.trace{stroke-dasharray:3 97;animation:trace 8s linear infinite}
+@keyframes trace{to{stroke-dashoffset:-100}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="166" fill="url(#night)"/>
+<circle cx="988" cy="93" r="191" fill="url(#highlight)" />
+<text x="49" y="46" font-size="18" fill="#a5bdff" class="mono" letter-spacing="3">03   /   ARCHITECTURE</text>
+<circle cx="895" cy="126" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="994" cy="159" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="976" cy="46" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="834" cy="102" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="1091" cy="75" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="997" cy="44" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="808" cy="10" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="1147" cy="74" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="796" cy="42" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="1032" cy="23" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="1009" cy="112" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="714" cy="15" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="760" cy="16" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="880" cy="158" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="1153" cy="162" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="1118" cy="55" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="937" cy="18" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="781" cy="59" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="780" cy="162" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="972" cy="136" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="1157" cy="72" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="778" cy="22" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="865" cy="47" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="1147" cy="79" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="1151" cy="125" r="0.75" fill="#fff1ce" opacity=".52"/>
+<circle cx="789" cy="135" r="1.25" fill="#fff1ce" opacity=".52"/>
+<circle cx="819" cy="32" r="1.5" fill="#fff1ce" opacity=".52"/>
+<circle cx="841" cy="122" r="0.75" fill="#fff1ce" opacity=".52"/>
+<text x="46" y="119" font-size="58" fill="#fff4de" textLength="752" lengthAdjust="spacingAndGlyphs" letter-spacing="-1">Engineering,<tspan dx="20" fill="#a5bdff" font-style="italic" font-size="34">with the whole system in mind</tspan></text>
+<g transform="translate(1136 37) scale(0.78)" class="glint">
+<path d="M0 -12Q.5 -1 8 0Q.5 1 0 12Q-.5 1 -8 0Q-.5 -1 0 -12" fill="#ffdda5" stroke="none" stroke-width="1" />
+</g>
+<g transform="translate(837 124) scale(0.56)" class="glint">
+<path d="M0 -12Q.5 -1 8 0Q.5 1 0 12Q-.5 1 -8 0Q-.5 -1 0 -12" fill="#a5bdff" stroke="none" stroke-width="1" />
+</g>
+<path d="M870 27 H900 Q920 27 935 83 T973 83 H1000 C1024 83 1024 27 1070 27 H1130" fill="none" stroke="url(#light)" stroke-width="1.7" opacity="0.6"/><path d="M870 27 H900 Q920 27 935 83 T973 83 H1000 C1024 83 1024 27 1070 27 H1130" fill="none" stroke="#fff4bb" stroke-width="2.8" pathLength="100" class="trace" style="animation-delay:-0.0s" stroke-linecap="round"/>
+<circle cx="866" cy="27" r="4" fill="#a5bdff" />
+<circle cx="1132" cy="27" r="4" fill="#ffddbc" />
+<path d="M870 55 H900 Q920 55 935 83 T973 83 H1000 C1024 83 1024 55 1070 55 H1130" fill="none" stroke="url(#light)" stroke-width="1.7" opacity="0.6"/><path d="M870 55 H900 Q920 55 935 83 T973 83 H1000 C1024 83 1024 55 1070 55 H1130" fill="none" stroke="#fff4bb" stroke-width="2.8" pathLength="100" class="trace" style="animation-delay:-1.37s" stroke-linecap="round"/>
+<circle cx="866" cy="55" r="4" fill="#a5bdff" />
+<circle cx="1132" cy="55" r="4" fill="#ffddbc" />
+<path d="M870 83 H900 Q920 83 935 83 T973 83 H1000 C1024 83 1024 83 1070 83 H1130" fill="none" stroke="url(#light)" stroke-width="1.7" opacity="0.6"/><path d="M870 83 H900 Q920 83 935 83 T973 83 H1000 C1024 83 1024 83 1070 83 H1130" fill="none" stroke="#fff4bb" stroke-width="2.8" pathLength="100" class="trace" style="animation-delay:-2.74s" stroke-linecap="round"/>
+<circle cx="866" cy="83" r="4" fill="#a5bdff" />
+<circle cx="1132" cy="83" r="4" fill="#ffddbc" />
+<path d="M870 111 H900 Q920 111 935 83 T973 83 H1000 C1024 83 1024 111 1070 111 H1130" fill="none" stroke="url(#light)" stroke-width="1.7" opacity="0.6"/><path d="M870 111 H900 Q920 111 935 83 T973 83 H1000 C1024 83 1024 111 1070 111 H1130" fill="none" stroke="#fff4bb" stroke-width="2.8" pathLength="100" class="trace" style="animation-delay:-4.11s" stroke-linecap="round"/>
+<circle cx="866" cy="111" r="4" fill="#a5bdff" />
+<circle cx="1132" cy="111" r="4" fill="#ffddbc" />
+<path d="M870 139 H900 Q920 139 935 83 T973 83 H1000 C1024 83 1024 139 1070 139 H1130" fill="none" stroke="url(#light)" stroke-width="1.7" opacity="0.6"/><path d="M870 139 H900 Q920 139 935 83 T973 83 H1000 C1024 83 1024 139 1070 139 H1130" fill="none" stroke="#fff4bb" stroke-width="2.8" pathLength="100" class="trace" style="animation-delay:-5.48s" stroke-linecap="round"/>
+<circle cx="866" cy="139" r="4" fill="#a5bdff" />
+<circle cx="1132" cy="139" r="4" fill="#ffddbc" />
+<circle cx="984" cy="83" r="24" fill="#15183a" stroke="#e3d3fb"/>
+<text x="984" y="91" font-size="22" fill="#fff1d6" text-anchor="middle" class="mono">{ }</text>
+</g>
+</svg>
