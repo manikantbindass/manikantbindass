@@ -417,3 +417,7 @@ In this example, **moved** supplies the query. Each query–key dot product is s
 </p>
 
 <p align="center"><a href="#top"><strong>↑ Back to the top</strong></a> &nbsp; · &nbsp; <a href="#featured-work">Featured work</a> &nbsp; · &nbsp; <a href="#ai-radar">AI Radar</a> &nbsp; · &nbsp; <a href="#connect">Connect</a></p>
+
+<p align="center">
+  <a href="#top"><img src="assets/aurora/nightfall.svg" width="100%" alt="Back to the top — Manikant Kumar’s initials inside a gold eclipse, with northern lights and a sailboat on a mountain lake." /></a>
+</p>
