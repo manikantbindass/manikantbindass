@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+  <title id="title">Revisit the AI timeline</title>
+  <desc id="desc">A moving light connects six language model milestones from 2020 through December 2026.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".55">
+      <stop stop-color="#0b182d"/><stop offset=".5" stop-color="#281733"/><stop offset="1" stop-color="#0b2935"/>
+    </linearGradient>
+    <linearGradient id="gold">
+      <stop stop-color="#87e6de"/><stop offset=".35" stop-color="#adbbff"/><stop offset=".7" stop-color="#fca5c9"/><stop offset="1" stop-color="#ffdd93"/>
+    </linearGradient>
+    <path id="track" d="M100 120C203 60 210 165 300 120S410 75 500 120S600 165 700 120S812 75 900 120S1015 167 1100 120" pathLength="100"/>
+  </defs>
+  <style>
+    text{font-family:'Segoe UI',Arial,sans-serif}
+    .year{font:600 19px Consolas,monospace;letter-spacing:2px}
+    .signal{stroke-dasharray:4 96;animation:travel 12s linear infinite}
+    @keyframes travel{from{stroke-dashoffset:4}to{stroke-dashoffset:-96}}
+    .ring{animation:glow 12s ease-in-out infinite;opacity:.45}
+    @keyframes glow{0%,100%{opacity:1}15%,85%{opacity:.26}}
+    @media(prefers-reduced-motion:reduce){.signal,.ring{animation:none}.signal{display:none}}
+  </style>
+  <rect width="1200" height="220" rx="22" fill="url(#night)"/>
+  <text x="42" y="54" fill="#ffedcd" style="font:italic 39px Georgia,serif">From GPT-3 to the latest releases</text>
+  <text x="1156" y="51" text-anchor="end" fill="#9fe7e7" class="year">EXPLORE AI RADAR ↗</text>
+  <g fill="none" stroke-linecap="round">
+    <use href="#track" stroke="url(#gold)" stroke-width="2.4"/>
+    <use href="#track" stroke="#fff2c2" stroke-width="5" class="signal"/>
+  </g>
+  <g text-anchor="middle">
+    <g transform="translate(100 120)" fill="#93f3e1">
+      <circle r="17" fill="none" stroke="#93f3e1" stroke-width="2" class="ring" style="animation-delay:-12.0s"/>
+      <circle r="8" stroke="#171527" stroke-width="2"/>
+      <text y="46" class="year">2020</text>
+      <text y="77" font-size="24" font-weight="600" fill="#fff4e8">GPT-3</text>
+    </g>
+    <g transform="translate(300 120)" fill="#9ab9f9">
+      <circle r="17" fill="none" stroke="#9ab9f9" stroke-width="2" class="ring" style="animation-delay:-9.6s"/>
+      <circle r="8" stroke="#171527" stroke-width="2"/>
+      <text y="46" class="year">2022</text>
+      <text y="77" font-size="24" font-weight="600" fill="#fff4e8">ChatGPT</text>
+    </g>
+    <g transform="translate(500 120)" fill="#c0a9ff">
+      <circle r="17" fill="none" stroke="#c0a9ff" stroke-width="2" class="ring" style="animation-delay:-7.2s"/>
+      <circle r="8" stroke="#171527" stroke-width="2"/>
+      <text y="46" class="year">2023</text>
+      <text y="77" font-size="24" font-weight="600" fill="#fff4e8">GPT-4</text>
+    </g>
+    <g transform="translate(700 120)" fill="#fbaacb">
+      <circle r="17" fill="none" stroke="#fbaacb" stroke-width="2" class="ring" style="animation-delay:-4.8s"/>
+      <circle r="8" stroke="#171527" stroke-width="2"/>
+      <text y="46" class="year">2024</text>
+      <text y="77" font-size="24" font-weight="600" fill="#fff4e8">GPT-4o</text>
+    </g>
+    <g transform="translate(900 120)" fill="#ffb291">
+      <circle r="17" fill="none" stroke="#ffb291" stroke-width="2" class="ring" style="animation-delay:-2.4s"/>
+      <circle r="8" stroke="#171527" stroke-width="2"/>
+      <text y="46" class="year">2025</text>
+      <text y="77" font-size="24" font-weight="600" fill="#fff4e8">DeepSeek-R1</text>
+    </g>
+    <g transform="translate(1100 120)" fill="#ffdf9a">
+      <circle r="17" fill="none" stroke="#ffdf9a" stroke-width="2" class="ring" style="animation-delay:0.0s"/>
+      <circle r="8" stroke="#171527" stroke-width="2"/>
+      <text y="46" class="year">DEC 2026</text>
+      <text y="77" font-size="24" font-weight="600" fill="#fff4e8">GPT-6.3 Astra</text>
+    </g>
+  </g>
+</svg>

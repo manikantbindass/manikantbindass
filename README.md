@@ -186,6 +186,8 @@ My current focus is **agentic AI, retrieval-augmented generation, secure APIs, a
 <h2><img src="assets/aurora/toolkit.svg" width="100%" alt="My toolkit" /></h2>
 
 <p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,express,sqlite,firebase&amp;perline=5" alt="HTML, CSS, Express.js, SQLite and Firebase" />
+  <br /><br />
   <img src="https://skillicons.dev/icons?i=java,py,js,ts,cpp,solidity&amp;perline=6" alt="Java, Python, JavaScript, TypeScript, C++ and Solidity" />
   <br /><br />
   <img src="https://skillicons.dev/icons?i=spring,dotnet,fastapi,nodejs,react,vue,postgres,mongodb,redis&amp;perline=9" alt="Spring, .NET, FastAPI, Node.js, React, Vue, PostgreSQL, MongoDB and Redis" />
@@ -195,6 +197,10 @@ My current focus is **agentic AI, retrieval-augmented generation, secure APIs, a
 
 | Focus | Tools & technologies |
 | :--- | :--- |
+| **Frontend** | HTML · CSS · JavaScript · TypeScript · React · Vue · Three.js · Responsive design |
+| **MERN stack** | MongoDB · Express.js · React · Node.js |
+| **Databases &amp; cloud services** | SQL · SQLite · PostgreSQL · MongoDB · Firebase · Redis |
+| **API development** | REST APIs · HTTP methods (GET, POST, PUT, PATCH, DELETE) · JSON · Authentication |
 | **Model APIs** | OpenAI · Anthropic Claude · Google Gemini · DeepSeek · Mistral · Hugging Face |
 | **RAG & agents** | LangChain · LlamaIndex · LangGraph · AutoGen · CrewAI · n8n |
 | **Retrieval & ML** | Pinecone · FAISS · Weaviate · PyTorch · TensorFlow · scikit-learn · MLflow |
@@ -217,7 +223,7 @@ A curated timeline of the releases shaping how I think about AI engineering.
 [December releases](#december-releases) · [Model comparison guide](#model-comparison) · [Timeline sources](#timeline-sources)
 
 <p align="center">
-  <img src="assets/ai-radar-jewel.svg" width="100%" alt="Animated AI timeline with six flip cards, from GPT-3 in 2020 to tool-using agents in 2026. October and November highlights include GPT-6.2 Astra and Sol, Claude Fable 5.2 and Mythos 5.2, and Gemini 4 Neon and Carbon." />
+  <img src="assets/ai-radar-jewel.svg" width="100%" alt="Animated AI timeline with six flip cards, from GPT-3 in 2020 to tool-using agents in 2026. October and November highlights include GPT-6.2 Astra and Sol, Claude Fable 5.2 and Mythos 5.2, and Gemini 4 Neon and Carbon. The bottom row follows December releases from Google, OpenAI, DeepSeek, Mistral and Anthropic." />
 </p>
 
 <a id="december-releases"></a>
@@ -411,6 +417,10 @@ In this example, **moved** supplies the query. Each query–key dot product is s
 - **Section 4** compares self-attention with recurrent and convolutional layers, including parallelism, compute cost, and the path between positions. [Read Section 4](https://arxiv.org/html/1706.03762#S4)
 
 </details>
+
+<p align="center">
+  <a href="#ai-radar"><img src="assets/aurora/model-history.svg" width="100%" alt="Explore the AI timeline from GPT-3 in 2020 through ChatGPT, GPT-4, GPT-4o, DeepSeek-R1 and the December 2026 releases." /></a>
+</p>
 
 <p align="center">
   <a href="mailto:manikantbindas@gmail.com"><img src="assets/profile-footer.svg" width="100%" alt="Build with intent. Keep exploring. Learn how systems work. Build something that matters. Click to email Manikant." /></a>

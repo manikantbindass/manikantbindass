@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="905" viewBox="0 0 1200 905" role="img" aria-labelledby="title desc">
-  <title id="title">AI model timeline — 2020 to November 2026</title>
-  <desc id="desc">Six cards flip in chronological order to explain milestones from GPT-3 and few-shot learning through multimodal assistants, reasoning models and tool-using agents. The October and November 2026 release highlights stay visible below the cards.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1066" viewBox="0 0 1200 1066" role="img" aria-labelledby="title desc">
+  <title id="title">AI model timeline — 2020 to December 2026</title>
+  <desc id="desc">Six cards flip in chronological order to explain milestones from GPT-3 and few-shot learning through multimodal assistants, reasoning models and tool-using agents. The October and November highlights lead into an animated December 2026 release sequence.</desc>
   <defs>
     <linearGradient id="background" x2="1" y2="1">
       <stop stop-color="#120b16"/>
@@ -57,13 +57,18 @@
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
       <path d="M36 0H0V36" fill="none" stroke="#eadac8" stroke-opacity=".041"/>
     </pattern>
-    <clipPath id="frame"><rect width="1200" height="905" rx="27"/></clipPath>
+    <clipPath id="frame"><rect width="1200" height="1066" rx="27"/></clipPath>
     <g id="card-frame">
       <rect width="360" height="156" rx="17" stroke="currentColor" stroke-opacity=".32"/>
       <rect x=".5" y=".5" width="359" height="155" rx="16.5" fill="currentColor" opacity=".045"/>
       <path d="M17 1H343" fill="none" stroke="currentColor" stroke-opacity=".4" stroke-linecap="round"/>
     </g>
     <path id="rail" d="M44 516H1156" pathLength="1"/>
+    <linearGradient id="december-glass" x2="1" y2=".5">
+      <stop stop-color="#28203e"/>
+      <stop offset=".5" stop-color="#20192e"/>
+      <stop offset="1" stop-color="#112b30"/>
+    </linearGradient>
   </defs>
   <style>
     text { font-family: "Segoe UI", Arial, sans-serif; }
@@ -97,20 +102,23 @@
       17%, 100% { transform: scaleX(.025) skewY(-7deg); opacity: 0; }
     }
     @keyframes travel { from { stroke-dashoffset: -.09; } to { stroke-dashoffset: -1.09; } }
+    .stop { animation: light 12s ease-in-out infinite; animation-delay: var(--delay); }
+    @keyframes light { 0%, 24%, 100% { opacity: .16 } 8%, 15% { opacity: 1 } }
+    .route { stroke-dasharray: .055 .945; animation: travel 12s linear infinite; }
     @media (prefers-reduced-motion: reduce) {
-      .face, .rail-signal { animation: none; }
-      .back, .rail-signal { display: none; }
+      .face, .rail-signal, .stop, .route { animation: none; }
+      .back, .rail-signal, .route { display: none; }
     }
   </style>
   <g clip-path="url(#frame)">
-    <rect width="1200" height="905" fill="url(#background)"/>
+    <rect width="1200" height="1066" fill="url(#background)"/>
     <ellipse cx="134" cy="137" rx="560" ry="460" fill="url(#wine-light)"/>
     <ellipse cx="1107" cy="526" rx="555" ry="525" fill="url(#jade-light)"/>
-    <rect width="1200" height="905" fill="url(#grid)"/>
-    <rect x=".75" y=".75" width="1198.5" height="903.5" rx="26" fill="none" stroke="url(#rail-accent)" stroke-opacity=".22"/>
+    <rect width="1200" height="1066" fill="url(#grid)"/>
+    <rect x=".75" y=".75" width="1198.5" height="1064.5" rx="26" fill="none" stroke="url(#rail-accent)" stroke-opacity=".22"/>
     <text x="43" y="44" fill="#ecd4ab" class="section-label mono">THE EVOLUTION OF INTELLIGENCE</text>
     <text x="41" y="88" fill="#fbf2e7" font-size="38" font-weight="750" letter-spacing="-.63">From language models to working agents.</text>
-    <text x="43" y="121" fill="#cfc1cd" font-size="17">Selected public milestones · Checked 27 November 2026</text>
+    <text x="43" y="121" fill="#cfc1cd" font-size="17">Selected public milestones · Checked 28 December 2026</text>
     <g transform="translate(42 159)" color="#f5d58e" class="milestone" style="--phase:0s">
       <g class="face front">
         <use href="#card-frame" fill="url(#amber-glass)"/>
@@ -299,6 +307,40 @@
         <text x="0" y="64" fill="#9be3c8" class="provider mono">GOOGLE DEEPMIND</text>
         <text x="0" y="89" class="release-title">Gemini 4 Neon / Carbon</text>
         <text x="0" y="112" class="release-meta">18 / 10 Nov · Both GA on the Gemini API</text>
+      </g>
+    </g>
+    <g transform="translate(42 869)">
+      <rect width="1116" height="158" rx="19" fill="url(#december-glass)" stroke="#c8a7ef" stroke-opacity=".36"/>
+      <text x="20" y="29" fill="#efcbff" class="section-label mono">DECEMBER 2026 / RELEASE HIGHLIGHTS</text>
+      <path d="M20 49H1096" stroke="url(#rail-accent)" stroke-width="2" opacity=".55"/>
+      <path d="M20 49H1096" stroke="#ffebaf" stroke-width="3" pathLength="1" class="route" stroke-linecap="round"/>
+      <g transform="translate(20 0)">
+        <circle cx="10" cy="49" r="11" fill="#ffcf96" class="stop" style="--delay:-1.2s"/>
+        <circle cx="10" cy="49" r="5" fill="#ffcf96" stroke="#181326" stroke-width="2"/>
+        <text x="0" y="81" class="provider mono" fill="#ffcf96">08 – 11 DEC</text>
+        <text x="0" y="110" font-size="19" font-weight="600" fill="#fff4ef">Gemini Nano Banana 3</text>
+        <text x="0" y="136" font-size="18" fill="#eee2e8">GPT-6.3 Astra</text>
+      </g>
+      <g transform="translate(292 0)">
+        <circle cx="10" cy="49" r="11" fill="#f6acce" class="stop" style="--delay:1.8s"/>
+        <circle cx="10" cy="49" r="5" fill="#f6acce" stroke="#181326" stroke-width="2"/>
+        <text x="0" y="81" class="provider mono" fill="#f6acce">14 – 16 DEC</text>
+        <text x="0" y="110" font-size="19" font-weight="600" fill="#fff4ef">DeepSeek V4.1 Flash 1214</text>
+        <text x="0" y="136" font-size="18" fill="#eee2e8">Gemini Live 1</text>
+      </g>
+      <g transform="translate(564 0)">
+        <circle cx="10" cy="49" r="11" fill="#cab9ff" class="stop" style="--delay:4.8s"/>
+        <circle cx="10" cy="49" r="5" fill="#cab9ff" stroke="#181326" stroke-width="2"/>
+        <text x="0" y="81" class="provider mono" fill="#cab9ff">17 – 18 DEC</text>
+        <text x="0" y="110" font-size="19" font-weight="600" fill="#fff4ef">Mistral 5 Nano &amp; Flash</text>
+        <text x="0" y="136" font-size="18" fill="#eee2e8">Gemini Helium</text>
+      </g>
+      <g transform="translate(836 0)">
+        <circle cx="10" cy="49" r="11" fill="#94ebd2" class="stop" style="--delay:7.8s"/>
+        <circle cx="10" cy="49" r="5" fill="#94ebd2" stroke="#181326" stroke-width="2"/>
+        <text x="0" y="81" class="provider mono" fill="#94ebd2">21 DEC</text>
+        <text x="0" y="110" font-size="19" font-weight="600" fill="#fff4ef">Claude Opus &amp; Sonnet 5.6</text>
+        <text x="0" y="136" font-size="18" fill="#eee2e8">Voxtral 3.1</text>
       </g>
     </g>
   </g>
