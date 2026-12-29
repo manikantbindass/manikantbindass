@@ -24,6 +24,26 @@
       <path d="M24 0H0V24" fill="none" stroke="#7de9da" stroke-opacity=".065"/>
     </pattern>
     <clipPath id="bounds"><rect width="680" height="120" rx="24"/></clipPath>
+<!-- Both the streak and the star follow the inset frame. -->
+<path id="rim" d="M24 6H656A18 18 0 0 1 674 24V96A18 18 0 0 1 656 114H24A18 18 0 0 1 6 96V24A18 18 0 0 1 24 6Z" pathLength="100"/>
+<linearGradient id="prism" x1="0" x2="1">
+  <stop stop-color="#44ffdf"/><stop offset=".25" stop-color="#8cbaff"/>
+  <stop offset=".52" stop-color="#ffa1e5"/><stop offset=".78" stop-color="#ffbd72"/>
+  <stop offset="1" stop-color="#fff1ad"/>
+</linearGradient>
+<radialGradient id="spark-halo">
+  <stop stop-color="#fff" stop-opacity=".96"/>
+  <stop offset=".22" stop-color="#fff" stop-opacity=".42"/>
+  <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</radialGradient>
+<filter id="rim-blur" filterUnits="userSpaceOnUse" x="0" y="0" width="680" height="120">
+  <feGaussianBlur stdDeviation="2.6"/>
+</filter>
+<g id="spark" transform="scale(.5)">
+  <circle r="15" fill="url(#spark-halo)"/>
+  <path fill="currentColor" d="M0 -12Q1 -2 15 0Q1 2 0 12Q-1 2 -15 0Q-1 -2 0 -12Z"/>
+  <path fill="#fff" d="M0 -9Q1 -1 11 0Q1 1 0 9Q-1 1 -11 0Q-1 -1 0 -9Z"/>
+</g>
   </defs>
   <style>
     .track, .signal { fill: none; stroke: #7de9da; stroke-linecap: round; stroke-linejoin: round; }
@@ -32,6 +52,15 @@
     .footer-signal { animation-duration: 7.4s; }
     @keyframes travel { from { stroke-dashoffset: .15; } to { stroke-dashoffset: -.85; } }
     @media (prefers-reduced-motion: reduce) { .signal { display: none; } }
+@supports not (offset-path:path("M0 0H1")){.rim-star{display:none}}
+/* One lap every 24 seconds. Negative delays distribute six stars evenly. */
+.rim-streak{fill:none;stroke:currentColor;stroke-linecap:round;stroke-dasharray:var(--length) calc(100px - var(--length));animation:rim-flow 24s linear var(--phase) infinite}
+.rim-star{offset-path:path("M24 6H656A18 18 0 0 1 674 24V96A18 18 0 0 1 656 114H24A18 18 0 0 1 6 96V24A18 18 0 0 1 24 6Z");offset-anchor:0px 0px;offset-rotate:0deg;animation:rim-orbit 24s linear var(--phase) infinite}
+.rim-star use{animation:rim-twinkle 2.6s ease-in-out var(--phase) infinite alternate}
+@keyframes rim-orbit{from{offset-distance:0%}to{offset-distance:100%}}
+@keyframes rim-flow{from{stroke-dashoffset:var(--length)}to{stroke-dashoffset:calc(var(--length) - 100px)}}
+@keyframes rim-twinkle{from{transform:scale(.68);opacity:.76}to{transform:scale(1);opacity:1}}
+@media (prefers-reduced-motion:reduce){.rim-lights{display:none}.rim-streak,.rim-star,.rim-star use{animation:none}}
   </style>
   <g clip-path="url(#bounds)">
     <rect width="680" height="120" fill="#06070b"/>
@@ -46,5 +75,52 @@
     <path d="M432 30C474 102 574 102 625 28" class="track"/>
     <path d="M432 30C474 102 574 102 625 28" pathLength="1" class="signal"/>
     <ellipse cx="529" cy="82" rx="34" ry="6" fill="#73e4d8" fill-opacity=".12"/>
+<g aria-hidden="true">
+  <use href="#rim" fill="none" stroke="url(#prism)" stroke-width="1.4" opacity=".65"/>
+  <g class="rim-lights">
+    <g color="#44ffe4" style="--phase:-3.1s">
+      <use href="#rim" class="rim-streak" style="--length:5.6px" stroke-width="5" opacity=".58" filter="url(#rim-blur)"/>
+      <use href="#rim" class="rim-streak" style="--length:4.8px" stroke-width="2.1" opacity=".72"/>
+      <use href="#rim" class="rim-streak" style="--length:2.6px" stroke-width="2.5"/>
+      <use href="#rim" class="rim-streak" style="--length:1px;stroke:#fff" stroke-width="1.4"/>
+      <g class="rim-star"><use href="#spark"/></g>
+    </g>
+    <g color="#ffc577" style="--phase:-7.1s">
+      <use href="#rim" class="rim-streak" style="--length:5.6px" stroke-width="5" opacity=".58" filter="url(#rim-blur)"/>
+      <use href="#rim" class="rim-streak" style="--length:4.8px" stroke-width="2.1" opacity=".72"/>
+      <use href="#rim" class="rim-streak" style="--length:2.6px" stroke-width="2.5"/>
+      <use href="#rim" class="rim-streak" style="--length:1px;stroke:#fff" stroke-width="1.4"/>
+      <g class="rim-star"><use href="#spark"/></g>
+    </g>
+    <g color="#fd92e2" style="--phase:-11.1s">
+      <use href="#rim" class="rim-streak" style="--length:5.6px" stroke-width="5" opacity=".58" filter="url(#rim-blur)"/>
+      <use href="#rim" class="rim-streak" style="--length:4.8px" stroke-width="2.1" opacity=".72"/>
+      <use href="#rim" class="rim-streak" style="--length:2.6px" stroke-width="2.5"/>
+      <use href="#rim" class="rim-streak" style="--length:1px;stroke:#fff" stroke-width="1.4"/>
+      <g class="rim-star"><use href="#spark"/></g>
+    </g>
+    <g color="#ffdc79" style="--phase:-15.1s">
+      <use href="#rim" class="rim-streak" style="--length:5.6px" stroke-width="5" opacity=".58" filter="url(#rim-blur)"/>
+      <use href="#rim" class="rim-streak" style="--length:4.8px" stroke-width="2.1" opacity=".72"/>
+      <use href="#rim" class="rim-streak" style="--length:2.6px" stroke-width="2.5"/>
+      <use href="#rim" class="rim-streak" style="--length:1px;stroke:#fff" stroke-width="1.4"/>
+      <g class="rim-star"><use href="#spark"/></g>
+    </g>
+    <g color="#67f5ff" style="--phase:-19.1s">
+      <use href="#rim" class="rim-streak" style="--length:5.6px" stroke-width="5" opacity=".58" filter="url(#rim-blur)"/>
+      <use href="#rim" class="rim-streak" style="--length:4.8px" stroke-width="2.1" opacity=".72"/>
+      <use href="#rim" class="rim-streak" style="--length:2.6px" stroke-width="2.5"/>
+      <use href="#rim" class="rim-streak" style="--length:1px;stroke:#fff" stroke-width="1.4"/>
+      <g class="rim-star"><use href="#spark"/></g>
+    </g>
+    <g color="#ff96bf" style="--phase:-23.1s">
+      <use href="#rim" class="rim-streak" style="--length:5.6px" stroke-width="5" opacity=".58" filter="url(#rim-blur)"/>
+      <use href="#rim" class="rim-streak" style="--length:4.8px" stroke-width="2.1" opacity=".72"/>
+      <use href="#rim" class="rim-streak" style="--length:2.6px" stroke-width="2.5"/>
+      <use href="#rim" class="rim-streak" style="--length:1px;stroke:#fff" stroke-width="1.4"/>
+      <g class="rim-star"><use href="#spark"/></g>
+    </g>
+  </g>
+</g>
   </g>
 </svg>
